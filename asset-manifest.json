@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-ecommerce-web/static/css/main.7e31c3d5.css",
+    "main.js": "/react-ecommerce-web/static/js/main.1e7b4f0a.js",
+    "index.html": "/react-ecommerce-web/index.html",
+    "main.7e31c3d5.css.map": "/react-ecommerce-web/static/css/main.7e31c3d5.css.map",
+    "main.1e7b4f0a.js.map": "/react-ecommerce-web/static/js/main.1e7b4f0a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7e31c3d5.css",
+    "static/js/main.1e7b4f0a.js"
+  ]
+}
